@@ -5,5 +5,6 @@
 - [项目介绍与目录](docs/project.md)
 - [安装与复现](docs/reproduction.md)
 - [基线算法和评价标准](docs/evaluation.md)
+- [协作准则](docs/collaboration.md)
 
 无需采集数据即可运行自检。安装依赖后，在仓库根目录执行 `python -m examples.synthetic_smoke`。
