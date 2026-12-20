@@ -16,3 +16,5 @@ __pycache__/
 *.pth
 *.log
 legacy/subjects.yaml
+opm_meg/data/site/subjects.yaml
+site-subjects.yaml

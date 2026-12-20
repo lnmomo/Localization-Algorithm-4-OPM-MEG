@@ -19,6 +19,7 @@ OPM-MEG（光泵磁强计脑磁图）在头外记录脑活动产生的磁场。�
 | 路径 | 用途 |
 | --- | --- |
 | `opm_meg/data/` | 数据核对、棘波分段、噪声估计、配准、导联场与仿真资产 |
+| `opm_meg/data/site/` | 独立的新病例预处理流程，包括连续波形清洗、模板 BEM 与批处理质控 |
 | `opm_meg/localization/` | 偶极子拟合、经典逆解、定位复跑及求解器 |
 | `opm_meg/models/` | DeepSIF 启发的 SimNet、训练及实测推理 |
 | `opm_meg/evaluation/` | 仿真评分、OPM/SQUID 分布比较、交付表图和复跑校验 |

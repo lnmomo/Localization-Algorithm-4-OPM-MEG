@@ -11,6 +11,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("replay", type=Path)
+    parser.add_argument("--weights-dir", type=Path, default=Path("runs"))
     args = parser.parse_args()
     cases = ("EPNC-009", "EPNC-012", "EPNC-025")
     verified = []
@@ -25,7 +26,7 @@ def main():
             if digest(replay_assets / name) != expected:
                 raise ValueError(f"{case}: regenerated {name} differs from archive")
         for emd, mode in enumerate(("off", "on")):
-            weights = Path("runs") / f"origin-simnet-0-{case}-emd{emd}" / "best.pt"
+            weights = args.weights_dir / f"origin-simnet-0-{case}-emd{emd}" / "best.pt"
             sha = digest(weights)
             if sha != summary["methods"][f"SimNet EMD-{mode}"]["checkpoint_sha256"]:
                 raise ValueError(f"{case}: archived EMD-{mode} checkpoint differs")

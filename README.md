@@ -4,6 +4,8 @@
 
 - [项目介绍与目录](docs/project.md)
 - [安装与复现](docs/reproduction.md)
+- [新病例预处理](docs/preprocessing.md)
+- [复跑所需的本地文件](docs/local-inputs.md)
 - [基线算法和评价标准](docs/evaluation.md)
 - [协作准则](docs/collaboration.md)
 

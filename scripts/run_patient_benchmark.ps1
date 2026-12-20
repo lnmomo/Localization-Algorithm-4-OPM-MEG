@@ -1,7 +1,8 @@
 param(
     [string]$InputRun = 'runs/squid-data-20261216',
     [string]$RunName = ('patient-benchmark-' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff')),
-    [switch]$UseArchivedWeights
+    [switch]$UseArchivedWeights,
+    [string]$ArchiveWeightsDir = 'runs'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -11,6 +12,9 @@ if ($RunName -notmatch '^[A-Za-z0-9][A-Za-z0-9_-]*$') {
 }
 $python = (Resolve-Path -LiteralPath '.venv/Scripts/python.exe').Path
 $inputRoot = (Resolve-Path -LiteralPath $InputRun).Path
+$weightsDir = if ($UseArchivedWeights) {
+    (Resolve-Path -LiteralPath $ArchiveWeightsDir).Path
+} else { 'runs' }
 $runRoot = Join-Path (Get-Location) "runs/$RunName"
 $cases = @('EPNC-009', 'EPNC-012', 'EPNC-025')
 $env:OPENBLAS_NUM_THREADS = '1'
@@ -47,7 +51,7 @@ Invoke-Stage 'forward' @('-m', 'opm_meg.data.build_candidate_opm_forward', "$run
     "$runRoot/coreg-python-batch", $forward, '--mindist-mm', '5')
 Invoke-Stage 'assets' @('-m', 'opm_meg.data.prepare_candidate_simnet', $forward, "$runRoot/coreg-python-batch", $assets)
 if ($UseArchivedWeights) {
-    Invoke-Stage 'checkpoint-verification' @('-m', 'opm_meg.evaluation.verify_patient_checkpoint_inputs', $inputRoot, $runRoot)
+    Invoke-Stage 'checkpoint-verification' @('-m', 'opm_meg.evaluation.verify_patient_checkpoint_inputs', $inputRoot, $runRoot, "--weights-dir", $weightsDir)
 }
 foreach ($case in $cases) {
     $caseInput = "$runRoot/opm-input/$case"
@@ -63,9 +67,9 @@ foreach ($case in $cases) {
             '--emd', "$emd", '--lam_emd', '0.1', '--selection', 'shared-loss')
     }
 }
-Invoke-Stage 'simnet' @('-m', 'opm_meg.models.evaluate_candidate_simnet', $assets, "$runRoot/opm-input", 'runs',
+Invoke-Stage 'simnet' @('-m', 'opm_meg.models.evaluate_candidate_simnet', $assets, "$runRoot/opm-input", $weightsDir,
     $simnet, '--prefix', $weightsPrefix)
-Invoke-Stage 'common-simulation' @('-m', 'opm_meg.evaluation.benchmark_candidate_simnet', $assets, $forward, 'runs',
+Invoke-Stage 'common-simulation' @('-m', 'opm_meg.evaluation.benchmark_candidate_simnet', $assets, $forward, $weightsDir,
     $common, '--prefix', $weightsPrefix)
 Invoke-Stage 'squid-agreement' @('-m', 'opm_meg.evaluation.score_opm_origin_sensitivity', $runRoot,
     "$runRoot/origin-agreement-all", '--include-simnet', '--zero-only')

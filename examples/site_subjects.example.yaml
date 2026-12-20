@@ -1,0 +1,16 @@
+subjects:
+  example:
+    # Relative to this YAML file. Use a local writable working copy of the MRI.
+    dir: ./site-example
+    raw: example_raw.fif
+    subjects_dir: freesurfer
+    mri_subject: example-mri
+    # scalp_surface: outer_skin.surf
+    # mri_fiducials: example-fiducials.fif
+    fsaverage_dir: ../templates/fsaverage
+    notch_hz: [50, 100, 150, 200, 250]
+    bandpass_hz: [1.0, 80.0]
+    sfreq_out: 200
+    epoch_tmin: -0.5
+    epoch_tmax: 0.3
+    baseline: [-0.1, -0.02]
