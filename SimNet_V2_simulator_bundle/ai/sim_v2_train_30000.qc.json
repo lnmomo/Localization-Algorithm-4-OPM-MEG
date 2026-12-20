@@ -1,0 +1,80 @@
+{
+  "status": "pass",
+  "n": 30000,
+  "shape": [
+    30000,
+    64,
+    100
+  ],
+  "mask_shape": [
+    30000,
+    2398
+  ],
+  "wave_shape": [
+    30000,
+    100
+  ],
+  "max_raw_snr_error_db": 3.203670573270756e-08,
+  "area_cm2": {
+    "min": 1.024053692817688,
+    "max": 24.99997901916504,
+    "median": 13.556472778320312
+  },
+  "snr_db": {
+    "min": -19.999364852905273,
+    "max": 9.999994277954102,
+    "median": -5.021054267883301
+  },
+  "latency_s": {
+    "min": -0.12999999523162842,
+    "max": 0.1899999976158142,
+    "median": 0.014999999664723873
+  },
+  "unique_seed_points": 2398,
+  "covariance_condition_number": 20.22403550943241,
+  "metadata": {
+    "schema": "simnet-v2-single-patch-v1",
+    "seed": 20261221,
+    "n": 30000,
+    "amp": 1.0957e-07,
+    "sfreq": 200.0,
+    "t_start": -0.2,
+    "t_end": 0.3,
+    "noise_covariance": "synthetic_dev_baseline_surrogate",
+    "covariance_sha256": "6583a000c3ab0c43132b8060b102227d55e594a3df273048fc9ebcda6393d8f3",
+    "assets_sha256": "7be24a84de7e4eafc5bba67d433f2b6b6e9a4ee7ac291e7326d6d5751cf6ee40",
+    "psd_sha256": "1c5ef38fd65a1d885e50c20fbc7522a76b3ffd456ffcc18a0ac3c3a81bc75fd2",
+    "wave": "mixed",
+    "noise": "mixed",
+    "nmm_fraction": 0.3,
+    "colored_fraction": 0.6,
+    "shrink": 0.1,
+    "area_range": [
+      1,
+      25
+    ],
+    "snr_range": [
+      -20,
+      10
+    ],
+    "counts": {
+      "gauss": 20936,
+      "nmm": 9064,
+      "nmm_fallback": 0,
+      "white": 11880,
+      "colored": 18120
+    },
+    "wave_codes": {
+      "0": "gauss",
+      "1": "nmm"
+    },
+    "noise_codes": {
+      "0": "white_temporal",
+      "1": "empirical_colored"
+    },
+    "patch_geometry": "euclidean proximity on cached volumetric grid",
+    "note": "Nominal BEM single patch; no actual clinical validation or independent multi-source labels."
+  },
+  "file_size_bytes": 728334109,
+  "dataset_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091"
+}

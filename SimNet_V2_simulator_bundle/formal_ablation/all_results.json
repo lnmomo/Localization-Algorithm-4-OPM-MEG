@@ -1,0 +1,142 @@
+[
+  {
+    "seed": 42,
+    "variant": "v1",
+    "params": 415267,
+    "best_epoch": 29,
+    "split_counts": {
+      "train": 21000,
+      "val": 3000,
+      "cal": 3000,
+      "test": 3000
+    },
+    "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+    "threshold": 0.6,
+    "noise_covariance": "train_baseline_surrogate",
+    "calibration_radius_mm_90": 33.09746170043945,
+    "test": {
+      "n": 3000,
+      "centroid_mm_median": 18.410419464111328,
+      "centroid_mm_p90": 33.3851318359375,
+      "peak_to_patch_mm_median": 12.250337600708008,
+      "dice_area_mean": 0.130105122923851,
+      "average_precision_mean": 0.12603941802215338,
+      "area_cm2_mae": 69.71276092529297,
+      "latency_ms_mae": 25.740000033130247,
+      "fallback_count": 0
+    },
+    "test_coverage_90": 0.898
+  },
+  {
+    "seed": 42,
+    "variant": "v2a",
+    "params": 994020,
+    "best_epoch": 60,
+    "split_counts": {
+      "train": 21000,
+      "val": 3000,
+      "cal": 3000,
+      "test": 3000
+    },
+    "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+    "threshold": 0.4,
+    "noise_covariance": "train_baseline_surrogate",
+    "calibration_radius_mm_90": 30.38292121887207,
+    "test": {
+      "n": 3000,
+      "centroid_mm_median": 17.588157653808594,
+      "centroid_mm_p90": 30.091819763183594,
+      "peak_to_patch_mm_median": 14.146791458129883,
+      "dice_area_mean": 0.1441214233636856,
+      "average_precision_mean": 0.13294668018354514,
+      "area_cm2_mae": 84.82491302490234,
+      "latency_ms_mae": 45.39333347350359,
+      "fallback_count": 0
+    },
+    "test_coverage_90": 0.9036666666666666
+  },
+  {
+    "seed": 42,
+    "variant": "v2b",
+    "params": 1299808,
+    "best_epoch": 10,
+    "split_counts": {
+      "train": 21000,
+      "val": 3000,
+      "cal": 3000,
+      "test": 3000
+    },
+    "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+    "threshold": 0.9,
+    "noise_covariance": "train_baseline_surrogate",
+    "calibration_radius_mm_90": 18.762983322143555,
+    "test": {
+      "n": 3000,
+      "centroid_mm_median": 5.603710174560547,
+      "centroid_mm_p90": 17.274372100830078,
+      "peak_to_patch_mm_median": 0.0,
+      "dice_area_mean": 0.5112382173538208,
+      "average_precision_mean": 0.5883811630182472,
+      "area_cm2_mae": 12.14744758605957,
+      "latency_ms_mae": 4.995000530456502,
+      "fallback_count": 14
+    },
+    "test_coverage_90": 0.9123333333333333
+  },
+  {
+    "seed": 42,
+    "variant": "v2c",
+    "params": 1478048,
+    "best_epoch": 15,
+    "split_counts": {
+      "train": 21000,
+      "val": 3000,
+      "cal": 3000,
+      "test": 3000
+    },
+    "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+    "threshold": 0.9,
+    "noise_covariance": "train_baseline_surrogate",
+    "calibration_radius_mm_90": 17.745197296142578,
+    "test": {
+      "n": 3000,
+      "centroid_mm_median": 5.167794227600098,
+      "centroid_mm_p90": 18.122705459594727,
+      "peak_to_patch_mm_median": 0.0,
+      "dice_area_mean": 0.5330284833908081,
+      "average_precision_mean": 0.6156471248650974,
+      "area_cm2_mae": 10.713379859924316,
+      "latency_ms_mae": 5.556667189225555,
+      "fallback_count": 14
+    },
+    "test_coverage_90": 0.896
+  },
+  {
+    "seed": 42,
+    "variant": "v2d",
+    "params": 1478048,
+    "best_epoch": 18,
+    "split_counts": {
+      "train": 21000,
+      "val": 3000,
+      "cal": 3000,
+      "test": 3000
+    },
+    "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+    "threshold": 0.9,
+    "noise_covariance": "train_baseline_surrogate",
+    "calibration_radius_mm_90": 17.56609535217285,
+    "test": {
+      "n": 3000,
+      "centroid_mm_median": 5.214442253112793,
+      "centroid_mm_p90": 17.10996437072754,
+      "peak_to_patch_mm_median": 0.0,
+      "dice_area_mean": 0.5342087149620056,
+      "average_precision_mean": 0.6200572160438401,
+      "area_cm2_mae": 9.185562133789062,
+      "latency_ms_mae": 7.250000481208165,
+      "fallback_count": 31
+    },
+    "test_coverage_90": 0.9043333333333333
+  }
+]
