@@ -1,0 +1,27 @@
+{
+  "variant": "v2d",
+  "params": 1478048,
+  "best_epoch": 15,
+  "split_counts": {
+    "train": 21000,
+    "val": 3000,
+    "cal": 3000,
+    "test": 3000
+  },
+  "data_sha256": "730fc4922672001448f1143ac5cdc36cbdd1e68bb9b2a5b08866c5742d581091",
+  "threshold": 0.9,
+  "noise_covariance": "train_baseline_surrogate",
+  "calibration_radius_mm_90": 17.790842056274414,
+  "test": {
+    "n": 3000,
+    "centroid_mm_median": 5.324062347412109,
+    "centroid_mm_p90": 17.16560173034668,
+    "peak_to_patch_mm_median": 0.0,
+    "dice_area_mean": 0.5199398398399353,
+    "average_precision_mean": 0.602046211202999,
+    "area_cm2_mae": 10.782564163208008,
+    "latency_ms_mae": 5.976667144298553,
+    "fallback_count": 16
+  },
+  "test_coverage_90": 0.9036666666666666
+}

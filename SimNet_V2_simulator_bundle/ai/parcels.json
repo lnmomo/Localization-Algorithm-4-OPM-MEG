@@ -1,0 +1,510 @@
+{
+ "parcels": [
+  {
+   "label": 1001,
+   "name": "bankssts",
+   "hemi": "lh",
+   "n_grid": 20,
+   "area_cm2": 10.44
+  },
+  {
+   "label": 1002,
+   "name": "caudalanteriorcingulate",
+   "hemi": "lh",
+   "n_grid": 11,
+   "area_cm2": 9.01
+  },
+  {
+   "label": 1003,
+   "name": "caudalmiddlefrontal",
+   "hemi": "lh",
+   "n_grid": 3,
+   "area_cm2": 21.51
+  },
+  {
+   "label": 1005,
+   "name": "cuneus",
+   "hemi": "lh",
+   "n_grid": 22,
+   "area_cm2": 13.7
+  },
+  {
+   "label": 1006,
+   "name": "entorhinal",
+   "hemi": "lh",
+   "n_grid": 8,
+   "area_cm2": 2.84
+  },
+  {
+   "label": 1007,
+   "name": "fusiform",
+   "hemi": "lh",
+   "n_grid": 81,
+   "area_cm2": 31.4
+  },
+  {
+   "label": 1008,
+   "name": "inferiorparietal",
+   "hemi": "lh",
+   "n_grid": 125,
+   "area_cm2": 54.77
+  },
+  {
+   "label": 1009,
+   "name": "inferiortemporal",
+   "hemi": "lh",
+   "n_grid": 78,
+   "area_cm2": 35.13
+  },
+  {
+   "label": 1010,
+   "name": "isthmuscingulate",
+   "hemi": "lh",
+   "n_grid": 28,
+   "area_cm2": 12.92
+  },
+  {
+   "label": 1011,
+   "name": "lateraloccipital",
+   "hemi": "lh",
+   "n_grid": 108,
+   "area_cm2": 49.78
+  },
+  {
+   "label": 1012,
+   "name": "lateralorbitofrontal",
+   "hemi": "lh",
+   "n_grid": 43,
+   "area_cm2": 26.63
+  },
+  {
+   "label": 1013,
+   "name": "lingual",
+   "hemi": "lh",
+   "n_grid": 51,
+   "area_cm2": 31.45
+  },
+  {
+   "label": 1014,
+   "name": "medialorbitofrontal",
+   "hemi": "lh",
+   "n_grid": 20,
+   "area_cm2": 21.78
+  },
+  {
+   "label": 1015,
+   "name": "middletemporal",
+   "hemi": "lh",
+   "n_grid": 73,
+   "area_cm2": 33.53
+  },
+  {
+   "label": 1016,
+   "name": "parahippocampal",
+   "hemi": "lh",
+   "n_grid": 18,
+   "area_cm2": 6.29
+  },
+  {
+   "label": 1017,
+   "name": "paracentral",
+   "hemi": "lh",
+   "n_grid": 16,
+   "area_cm2": 11.96
+  },
+  {
+   "label": 1018,
+   "name": "parsopercularis",
+   "hemi": "lh",
+   "n_grid": 18,
+   "area_cm2": 15.28
+  },
+  {
+   "label": 1019,
+   "name": "parsorbitalis",
+   "hemi": "lh",
+   "n_grid": 1,
+   "area_cm2": 6.71
+  },
+  {
+   "label": 1020,
+   "name": "parstriangularis",
+   "hemi": "lh",
+   "n_grid": 6,
+   "area_cm2": 13.27
+  },
+  {
+   "label": 1021,
+   "name": "pericalcarine",
+   "hemi": "lh",
+   "n_grid": 19,
+   "area_cm2": 14.06
+  },
+  {
+   "label": 1022,
+   "name": "postcentral",
+   "hemi": "lh",
+   "n_grid": 32,
+   "area_cm2": 40.39
+  },
+  {
+   "label": 1023,
+   "name": "posteriorcingulate",
+   "hemi": "lh",
+   "n_grid": 29,
+   "area_cm2": 13.16
+  },
+  {
+   "label": 1024,
+   "name": "precentral",
+   "hemi": "lh",
+   "n_grid": 29,
+   "area_cm2": 47.66
+  },
+  {
+   "label": 1025,
+   "name": "precuneus",
+   "hemi": "lh",
+   "n_grid": 99,
+   "area_cm2": 45.95
+  },
+  {
+   "label": 1026,
+   "name": "rostralanteriorcingulate",
+   "hemi": "lh",
+   "n_grid": 9,
+   "area_cm2": 8.17
+  },
+  {
+   "label": 1028,
+   "name": "superiorfrontal",
+   "hemi": "lh",
+   "n_grid": 7,
+   "area_cm2": 76.89
+  },
+  {
+   "label": 1029,
+   "name": "superiorparietal",
+   "hemi": "lh",
+   "n_grid": 114,
+   "area_cm2": 63.83
+  },
+  {
+   "label": 1030,
+   "name": "superiortemporal",
+   "hemi": "lh",
+   "n_grid": 99,
+   "area_cm2": 39.89
+  },
+  {
+   "label": 1031,
+   "name": "supramarginal",
+   "hemi": "lh",
+   "n_grid": 68,
+   "area_cm2": 38.12
+  },
+  {
+   "label": 1033,
+   "name": "temporalpole",
+   "hemi": "lh",
+   "n_grid": 9,
+   "area_cm2": 4.89
+  },
+  {
+   "label": 1034,
+   "name": "transversetemporal",
+   "hemi": "lh",
+   "n_grid": 11,
+   "area_cm2": 4.6
+  },
+  {
+   "label": 1035,
+   "name": "insula",
+   "hemi": "lh",
+   "n_grid": 55,
+   "area_cm2": 20.56
+  },
+  {
+   "label": 2001,
+   "name": "bankssts",
+   "hemi": "rh",
+   "n_grid": 23,
+   "area_cm2": 8.76
+  },
+  {
+   "label": 2002,
+   "name": "caudalanteriorcingulate",
+   "hemi": "rh",
+   "n_grid": 8,
+   "area_cm2": 5.09
+  },
+  {
+   "label": 2003,
+   "name": "caudalmiddlefrontal",
+   "hemi": "rh",
+   "n_grid": 2,
+   "area_cm2": 22.21
+  },
+  {
+   "label": 2005,
+   "name": "cuneus",
+   "hemi": "rh",
+   "n_grid": 31,
+   "area_cm2": 15.5
+  },
+  {
+   "label": 2006,
+   "name": "entorhinal",
+   "hemi": "rh",
+   "n_grid": 14,
+   "area_cm2": 3.6
+  },
+  {
+   "label": 2007,
+   "name": "fusiform",
+   "hemi": "rh",
+   "n_grid": 61,
+   "area_cm2": 28.65
+  },
+  {
+   "label": 2008,
+   "name": "inferiorparietal",
+   "hemi": "rh",
+   "n_grid": 120,
+   "area_cm2": 54.8
+  },
+  {
+   "label": 2009,
+   "name": "inferiortemporal",
+   "hemi": "rh",
+   "n_grid": 65,
+   "area_cm2": 34.42
+  },
+  {
+   "label": 2010,
+   "name": "isthmuscingulate",
+   "hemi": "rh",
+   "n_grid": 29,
+   "area_cm2": 12.26
+  },
+  {
+   "label": 2011,
+   "name": "lateraloccipital",
+   "hemi": "rh",
+   "n_grid": 120,
+   "area_cm2": 54.91
+  },
+  {
+   "label": 2012,
+   "name": "lateralorbitofrontal",
+   "hemi": "rh",
+   "n_grid": 31,
+   "area_cm2": 26.19
+  },
+  {
+   "label": 2013,
+   "name": "lingual",
+   "hemi": "rh",
+   "n_grid": 59,
+   "area_cm2": 29.31
+  },
+  {
+   "label": 2014,
+   "name": "medialorbitofrontal",
+   "hemi": "rh",
+   "n_grid": 24,
+   "area_cm2": 23.1
+  },
+  {
+   "label": 2015,
+   "name": "middletemporal",
+   "hemi": "rh",
+   "n_grid": 41,
+   "area_cm2": 37.73
+  },
+  {
+   "label": 2016,
+   "name": "parahippocampal",
+   "hemi": "rh",
+   "n_grid": 19,
+   "area_cm2": 6.47
+  },
+  {
+   "label": 2017,
+   "name": "paracentral",
+   "hemi": "rh",
+   "n_grid": 23,
+   "area_cm2": 16.55
+  },
+  {
+   "label": 2018,
+   "name": "parsopercularis",
+   "hemi": "rh",
+   "n_grid": 7,
+   "area_cm2": 14.97
+  },
+  {
+   "label": 2020,
+   "name": "parstriangularis",
+   "hemi": "rh",
+   "n_grid": 1,
+   "area_cm2": 17.87
+  },
+  {
+   "label": 2021,
+   "name": "pericalcarine",
+   "hemi": "rh",
+   "n_grid": 23,
+   "area_cm2": 14.96
+  },
+  {
+   "label": 2022,
+   "name": "postcentral",
+   "hemi": "rh",
+   "n_grid": 13,
+   "area_cm2": 41.09
+  },
+  {
+   "label": 2023,
+   "name": "posteriorcingulate",
+   "hemi": "rh",
+   "n_grid": 28,
+   "area_cm2": 12.98
+  },
+  {
+   "label": 2024,
+   "name": "precentral",
+   "hemi": "rh",
+   "n_grid": 12,
+   "area_cm2": 43.93
+  },
+  {
+   "label": 2025,
+   "name": "precuneus",
+   "hemi": "rh",
+   "n_grid": 89,
+   "area_cm2": 43.59
+  },
+  {
+   "label": 2026,
+   "name": "rostralanteriorcingulate",
+   "hemi": "rh",
+   "n_grid": 7,
+   "area_cm2": 5.3
+  },
+  {
+   "label": 2028,
+   "name": "superiorfrontal",
+   "hemi": "rh",
+   "n_grid": 10,
+   "area_cm2": 70.84
+  },
+  {
+   "label": 2029,
+   "name": "superiorparietal",
+   "hemi": "rh",
+   "n_grid": 91,
+   "area_cm2": 60.6
+  },
+  {
+   "label": 2030,
+   "name": "superiortemporal",
+   "hemi": "rh",
+   "n_grid": 35,
+   "area_cm2": 37.85
+  },
+  {
+   "label": 2031,
+   "name": "supramarginal",
+   "hemi": "rh",
+   "n_grid": 35,
+   "area_cm2": 40.01
+  },
+  {
+   "label": 2033,
+   "name": "temporalpole",
+   "hemi": "rh",
+   "n_grid": 8,
+   "area_cm2": 5.43
+  },
+  {
+   "label": 2034,
+   "name": "transversetemporal",
+   "hemi": "rh",
+   "n_grid": 9,
+   "area_cm2": 3.37
+  },
+  {
+   "label": 2035,
+   "name": "insula",
+   "hemi": "rh",
+   "n_grid": 50,
+   "area_cm2": 20.69
+  }
+ ],
+ "labels": [
+  1001,
+  1002,
+  1003,
+  1005,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010,
+  1011,
+  1012,
+  1013,
+  1014,
+  1015,
+  1016,
+  1017,
+  1018,
+  1019,
+  1020,
+  1021,
+  1022,
+  1023,
+  1024,
+  1025,
+  1026,
+  1028,
+  1029,
+  1030,
+  1031,
+  1033,
+  1034,
+  1035,
+  2001,
+  2002,
+  2003,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026,
+  2028,
+  2029,
+  2030,
+  2031,
+  2033,
+  2034,
+  2035
+ ]
+}
