@@ -1,0 +1,24 @@
+[
+  {
+    "case": "example-only",
+    "match": "confirmed-spike-type",
+    "method": "SimNet",
+    "mri_id": "example-patient-mri",
+    "opm": {
+      "space": "head_mm",
+      "mri_id": "example-patient-mri",
+      "points_file": "example-opm-points.csv",
+      "event": "example-opm-event",
+      "epoch_row": 0,
+      "point": "peak",
+      "trans": "example-opm-trans.fif"
+    },
+    "squid": {
+      "space": "head_m",
+      "mri_id": "example-patient-mri",
+      "dipole_file": "example-squid.dip",
+      "dipole_index": 0,
+      "trans": "example-squid-trans.fif"
+    }
+  }
+]

@@ -1,0 +1,4 @@
+subjects:
+  example:
+    dir: ../data/legacy-subject
+    subjects_dir: freesurfer
