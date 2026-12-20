@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "n": 1000,
+  "maximum_label_error": {
+    "area_cm2": 9.5367431640625e-07,
+    "centroid_mm": 4.152876158937475e-06,
+    "latency_s": 3.576278717609682e-09,
+    "snr_db": 9.412277357512266e-07,
+    "wave_peak": 0.0
+  },
+  "tolerance": {
+    "area_cm2": 0.0001,
+    "centroid_mm": 0.0001,
+    "latency_s": 1e-06,
+    "snr_db": 0.001,
+    "wave_peak": 1e-06
+  },
+  "sha256": "51721c7400c34bebfc082a6574458a8a6223700d5a6dde00e1681c4310d7a01b",
+  "note": "numerical consistency only, not physiological or clinical ground truth"
+}
